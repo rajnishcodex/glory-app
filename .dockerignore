@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.git/
+.gitignore
+.railway/
+.env
+.venv/
+venv/
+*.log
+Dockerfile
+.dockerignore
+railway.json
