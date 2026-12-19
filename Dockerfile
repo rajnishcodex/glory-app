@@ -13,4 +13,4 @@ RUN pip install --upgrade pip && pip install -r requirements.txt
 # Copy project files (do not modify obfuscated scripts)
 COPY . .
 
-CMD ["python", "app.py"]
+CMD ["python", "run.py"]
